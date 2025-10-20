@@ -1,0 +1,14 @@
+A. Using a tree is appropriate for the doctor structure because you want to be able to keep the order
+of the employees and what authority they are under. Within a tree, it will use a root with left and right nodes
+to keep each name organized. 
+
+B. The order methods have different purposes on how to display the structure. They print out in a list so
+a user is able to see the order without a displayed tree. So, a software engineer would use preorder to see what 
+the first item or task would be, and progress through each side. This might look like a folder organization, where you 
+enter into subfolder of a main folder. An inorder would be used to display certain items in order as in timestamps or names.
+Lastly, an engineer would use a postorder method when one needs to remove empty or completed tasks and reorder the structure. 
+
+C. Heaps help simulate real-time systems because they show the most important thing to get done. 
+Within a hospital, a doctor and nurse must know what conditions need to be taken care of before others. If someone has a bullet wound
+and someone with the flu both come in at the same time, they obviously would put the bullet wound victim as a top priority. 
+As patients stay in a hopsital, doctors need to know which patients need to be having a surgery before others or taking steps before others as well. 
